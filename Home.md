@@ -11,3 +11,6 @@
 * 데이터 크기를 퍼센트로 출력
 * 퍼센트를 기반으로 원형 그래프 출력
 
+### **03 참조**
+https://github.com/vdevelg/listdir
+https://github.com/MrTequila/kivy-PieChart
