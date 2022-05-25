@@ -1,7 +1,7 @@
 # **Dir_Pie_Chart Wiki**
 
 ### **01 소개**
-<img src="https://https://user-images.githubusercontent.com/102271583/170237396-fabef08a-dcf5-482a-9025-d68c7540fdf9.png width="200" height="400"/>
+![PieChartApp](https://user-images.githubusercontent.com/102271583/170237396-fabef08a-dcf5-482a-9025-d68c7540fdf9.png)
 
 프로그램이 위치한 디렉토리에 있는 데이터를 원형 그래프로 시각화 하는 프로그램
 
